@@ -1,8 +1,7 @@
 import { Request, Response, NextFunction } from "express";
 import jwt from "jsonwebtoken";
+import { JWT_SECRET } from "../config/env";
 import { User } from "../models";
-
-const JWT_SECRET = process.env.JWT_SECRET || "dev-secret-change-me";
 
 // Passport's own @types declare an empty Express.User interface that
 // Request.user is typed against; augment it to be our real model so every

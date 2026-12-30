@@ -1,4 +1,4 @@
-﻿# CV Platform
+# CV Platform
 
 A recruiter/candidate CV management system built as a full-stack course project. Recruiters maintain a shared **Attribute Library** and use it to compose **Positions** — reusable, access-controlled CV templates — from which candidate **CVs** are generated, reviewed, published, and discussed.
 
@@ -95,7 +95,7 @@ Per-position Markdown-formatted discussion threads and one-like-per-recruiter vo
 
 ```bash
 cd backend
-cp .env.example .env
+cp .env.example .env   # then set JWT_SECRET, see the note in the file
 npm install
 npm run seed   # creates demo users and sample attributes
 npm run dev    # http://localhost:4000
@@ -118,8 +118,3 @@ All demo accounts use the password `password123`.
 | `admin@demo.io`       | Admin, Recruiter, Candidate    |
 | `recruiter@demo.io`   | Recruiter                      |
 | `candidate@demo.io`   | Candidate                      |
-
-
-
-
-
